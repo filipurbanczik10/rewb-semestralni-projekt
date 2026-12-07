@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="cs">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Úvod | Autohifi v Insignii</title>
+    <link rel="stylesheet" href="assets/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="styl.css">
+</head>
+<body>
+<header>
+    <nav class="navbar navbar-expand-lg navbar-dark" aria-label="Hlavní navigace">
+        <div class="container py-2">
+            <a class="navbar-brand fw-bold" href="index.html"><i class="bi bi-speaker" aria-hidden="true"></i> Autohifi v Insignii</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+                    aria-controls="menu" aria-expanded="false" aria-label="Otevřít menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto gap-lg-2">
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Úvod</a></li>
+                    <li class="nav-item"><a class="nav-link" href="insignia.html">Moje Insignia</a></li>
+                    <li class="nav-item"><a class="nav-link" href="katalog.html">Katalog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="montaz.html">Montáž</a></li>
+                    <li class="nav-item"><a class="nav-link" href="vyber.html">Jak vybírat</a></li>
+                    <li class="nav-item"><a class="nav-link" href="sestava.html">Moje sestava</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+</header>
+<main class="container py-4">
+    <div id="fotky" class="carousel slide overflow-hidden rounded" data-bs-ride="carousel" aria-label="Fotografie modelu Opel Insignia">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#fotky" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Snímek 1"></button>
+            <button type="button" data-bs-target="#fotky" data-bs-slide-to="1" aria-label="Snímek 2"></button>
+            <button type="button" data-bs-target="#fotky" data-bs-slide-to="2" aria-label="Snímek 3"></button>
+        </div>
+        <div class="carousel-inner">
+            <div class="carousel-item active" data-bs-interval="6500">
+                <img class="d-block w-100" src="assets/auto.webp" alt="Bílý Opel Insignia zepředu">
+                <div class="carousel-caption"><p class="mb-0 fw-semibold">Insignia Sports Tourer</p></div>
+            </div>
+            <div class="carousel-item" data-bs-interval="6500">
+                <img class="d-block w-100" src="assets/auto2.webp" alt="Opel Insignia na ilustrační fotce">
+                <div class="carousel-caption"><p class="mb-0 fw-semibold">Auto v detailu</p></div>
+            </div>
+            <div class="carousel-item" data-bs-interval="6500">
+                <img class="d-block w-100" src="assets/auto3.webp" alt="Druhý pohled na Opel Insignia">
+                <div class="carousel-caption"><p class="mb-0 fw-semibold">Insignia z jiného úhlu</p></div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#fotky" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Předchozí</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#fotky" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Další</span>
+        </button>
+    </div>
+    <section class="uvod py-5">
+        <h1 class="display-5 fw-bold">Autohifi v mojí Insignii</h1>
+        <p class="lead">V autě mi chybí výraznější basy. Zjišťuju proto, které reproduktory se vejdou do předních dveří a co zvládne původní rádio CD 500.</p>
+        <div class="d-flex flex-wrap gap-2">
+            <a class="btn btn-primary" href="katalog.html"><i class="bi bi-list-ul" aria-hidden="true"></i> Projít katalog</a>
+            <a class="btn btn-outline-primary" href="insignia.html">Moje auto</a>
+        </div>
+    </section>
+    <section class="pb-3">
+        <h2 class="h4 mb-3">Od výběru k montáži</h2>
+        <div class="row g-3">
+            <div class="col-md-4"><div class="card h-100"><div class="card-body"><h3 class="h5">Výběr reproduktorů</h3><p>Průměr, impedance a citlivost při výběru k původnímu rádiu.</p><a href="vyber.html">Jak vybírat</a></div></div></div>
+            <div class="col-md-4"><div class="card h-100"><div class="card-body"><h3 class="h5">Příprava dveří</h3><p>Co si zjistit o uchycení reproduktorů a tlumení dveří.</p><a href="montaz.html">Plán montáže</a></div></div></div>
+            <div class="col-md-4"><div class="card h-100"><div class="card-body"><h3 class="h5">Vlastní plán</h3><p>Zapiš si údaje o autě a rozpočet na úpravu zvuku.</p><a href="sestava.html">Otevřít formulář</a></div></div></div>
+        </div>
+    </section>
+    
+</main>
+<footer class="border-top mt-auto py-4">
+    <div class="container d-flex flex-wrap justify-content-between gap-2">
+        <span>Autohifi v Insignii</span>
+        <a href="wireframe.html">Mobilní wireframe</a>
+    </div>
+</footer>
+<script src="assets/bootstrap.bundle.min.js"></script>
+</body>
+</html>

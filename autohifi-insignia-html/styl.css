@@ -1,0 +1,41 @@
+body {
+    background: #f3f5f7;
+    color: #202c34;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+header { background: #192934; }
+.navbar-brand .bi { color: #fbc487; margin-right: .25rem; }
+footer { background: white; }
+.uvod { max-width: 46rem; }
+
+.carousel-item img {
+    height: clamp(14rem, 42vw, 29rem);
+    object-fit: cover;
+    object-position: center 56%;
+}
+
+.carousel-caption p {
+    display: inline-block;
+    background: #14232ce6;
+    padding: .35rem .7rem;
+    border-radius: .25rem;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    background-color: #13202ccc;
+    border-radius: 50%;
+    background-size: 55%;
+    width: 2.5rem;
+    height: 2.5rem;
+}
+
+.table-responsive table { min-width: 35rem; }
+
+@media (max-width: 575px) {
+    .carousel-caption { padding: 0; bottom: 1.8rem; }
+    .navbar-brand { font-size: 1.1rem; }
+}

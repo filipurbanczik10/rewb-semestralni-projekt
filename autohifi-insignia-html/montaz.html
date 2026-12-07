@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="cs">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Montáž | Autohifi v Insignii</title>
+    <link rel="stylesheet" href="assets/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="styl.css">
+</head>
+<body>
+<header>
+    <nav class="navbar navbar-expand-lg navbar-dark" aria-label="Hlavní navigace">
+        <div class="container py-2">
+            <a class="navbar-brand fw-bold" href="index.html"><i class="bi bi-speaker" aria-hidden="true"></i> Autohifi v Insignii</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+                    aria-controls="menu" aria-expanded="false" aria-label="Otevřít menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto gap-lg-2">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Úvod</a></li>
+                    <li class="nav-item"><a class="nav-link" href="insignia.html">Moje Insignia</a></li>
+                    <li class="nav-item"><a class="nav-link" href="katalog.html">Katalog</a></li>
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="montaz.html">Montáž</a></li>
+                    <li class="nav-item"><a class="nav-link" href="vyber.html">Jak vybírat</a></li>
+                    <li class="nav-item"><a class="nav-link" href="sestava.html">Moje sestava</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+</header>
+<main class="container py-4">
+    <nav aria-label="Drobečková navigace">
+        <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a href="index.html">Úvod</a></li>
+            <li class="breadcrumb-item active" aria-current="page">Montáž</li>
+        </ol>
+    </nav>
+    <h1>Plán montáže</h1>
+    <p class="lead">Co si chci ověřit, než objednám reproduktory.</p>
+    <ul class="nav nav-tabs mt-4" role="tablist">
+        <li class="nav-item" role="presentation"><button class="nav-link active" id="predni-tab" data-bs-toggle="tab" data-bs-target="#predni" type="button" role="tab" aria-controls="predni" aria-selected="true">Přední dveře</button></li>
+        <li class="nav-item" role="presentation"><button class="nav-link" id="zadni-tab" data-bs-toggle="tab" data-bs-target="#zadni" type="button" role="tab" aria-controls="zadni" aria-selected="false">Zadní dveře</button></li>
+        <li class="nav-item" role="presentation"><button class="nav-link" id="tlumeni-tab" data-bs-toggle="tab" data-bs-target="#tlumeni" type="button" role="tab" aria-controls="tlumeni" aria-selected="false">Tlumení</button></li>
+    </ul>
+    <div class="tab-content border border-top-0 rounded-bottom bg-white p-3 p-md-4">
+        <section class="tab-pane fade show active" id="predni" role="tabpanel" aria-labelledby="predni-tab" tabindex="0">
+            <h2 class="h4">Přední dveře</h2>
+            <p class="mb-0">Vpředu sedím nejčastěji, takže tam začnu. Změřím otvor, hloubku za reproduktorem a ověřím konektory i umístění výškového měniče.</p>
+        </section>
+        <section class="tab-pane fade" id="zadni" role="tabpanel" aria-labelledby="zadni-tab" tabindex="0">
+            <h2 class="h4">Zadní dveře</h2>
+            <p class="mb-0">Vzadu vozím lidi spíš výjimečně. Zadní dveře zatím nechám v původním stavu a po úpravě předku posoudím, jestli má jejich výměna smysl.</p>
+        </section>
+        <section class="tab-pane fade" id="tlumeni" role="tabpanel" aria-labelledby="tlumeni-tab" tabindex="0">
+            <h2 class="h4">Tlumení</h2>
+            <p class="mb-0">Na rezonující plech se používá antivibrační materiál. Při plánování počítám s místem pro pohyb skla, přístupem ke kabelům a volnými odtokovými otvory.</p>
+        </section>
+    </div>
+</main>
+<footer class="border-top mt-auto py-4">
+    <div class="container d-flex flex-wrap justify-content-between gap-2">
+        <span>Autohifi v Insignii</span>
+        <a href="wireframe.html">Mobilní wireframe</a>
+    </div>
+</footer>
+<script src="assets/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="cs">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Moje Insignia | Autohifi v Insignii</title>
+    <link rel="stylesheet" href="assets/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="styl.css">
+</head>
+<body>
+<header>
+    <nav class="navbar navbar-expand-lg navbar-dark" aria-label="Hlavní navigace">
+        <div class="container py-2">
+            <a class="navbar-brand fw-bold" href="index.html"><i class="bi bi-speaker" aria-hidden="true"></i> Autohifi v Insignii</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+                    aria-controls="menu" aria-expanded="false" aria-label="Otevřít menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto gap-lg-2">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Úvod</a></li>
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="insignia.html">Moje Insignia</a></li>
+                    <li class="nav-item"><a class="nav-link" href="katalog.html">Katalog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="montaz.html">Montáž</a></li>
+                    <li class="nav-item"><a class="nav-link" href="vyber.html">Jak vybírat</a></li>
+                    <li class="nav-item"><a class="nav-link" href="sestava.html">Moje sestava</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+</header>
+<main class="container py-4">
+    <nav aria-label="Drobečková navigace">
+        <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a href="index.html">Úvod</a></li>
+            <li class="breadcrumb-item active" aria-current="page">Moje Insignia</li>
+        </ol>
+    </nav>
+    <h1>Moje Insignia</h1>
+    <p class="lead uvod">Jezdím bílým Opelem Insignia Sports Tourer z roku 2010. Mám původní rádio CD 500 a základní ozvučení.</p>
+    <section class="card uvod my-4"><div class="card-body p-4">
+        <h2 class="h4">Co chci zlepšit</h2>
+        <p>Při běžné jízdě mi chybí basy. Začnu u předních dveří, kde mě zajímá prostor pro reproduktor, stav původních úchytů a možnosti tlumení.</p>
+        <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#detail"><i class="bi bi-info-circle" aria-hidden="true"></i> Detail auta a audia</button>
+    </div></section>
+    <a class="btn btn-outline-primary" href="montaz.html">Plán montáže</a>
+    <div class="modal fade" id="detail" tabindex="-1" aria-labelledby="detail-nadpis" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered"><div class="modal-content">
+            <div class="modal-header">
+                <h2 class="modal-title fs-5" id="detail-nadpis">Detail auta a audia</h2>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Zavřít"></button>
+            </div>
+            <div class="modal-body">
+                <dl class="row mb-0">
+                    <dt class="col-4">Auto</dt><dd class="col-8">Opel Insignia Sports Tourer, 2010</dd>
+                    <dt class="col-4">Motor</dt><dd class="col-8">2.0 CDTI, 118 kW</dd>
+                    <dt class="col-4">Rádio</dt><dd class="col-8">CD 500</dd>
+                    <dt class="col-4">Ozvučení</dt><dd class="col-8">Základní sestava</dd>
+                </dl>
+            </div>
+            <div class="modal-footer"><button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Zavřít</button></div>
+        </div></div>
+    </div>
+</main>
+<footer class="border-top mt-auto py-4">
+    <div class="container d-flex flex-wrap justify-content-between gap-2">
+        <span>Autohifi v Insignii</span>
+        <a href="wireframe.html">Mobilní wireframe</a>
+    </div>
+</footer>
+<script src="assets/bootstrap.bundle.min.js"></script>
+</body>
+</html>
